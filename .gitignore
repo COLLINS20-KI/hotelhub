@@ -1,0 +1,5 @@
+node_modules/
+backend/hotelhub.db
+backend/hotelhub.db-shm
+backend/hotelhub.db-wal
+.env
